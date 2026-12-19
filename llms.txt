@@ -1,18 +1,21 @@
 # NoBench
 
-> NoBench is an Android app for organizing social padel tournaments: Americano, Mexicano, Team Americano and Mixed Americano. Its rotation guarantees that nobody sits out twice in a row whenever fewer than half the players must rest, and sit-outs never differ by more than one between players. Works fully offline, no account, no ads.
+> NoBench is an Android app for organizing social padel tournaments in six formats: Americano, Mexicano, Team Americano, Team Mexicano, Mixed Americano and Mixicano. Its rotation guarantees that nobody sits out twice in a row whenever fewer than half the players must rest, and sit-outs never differ by more than one between players. Works fully offline, no account, no ads.
 
 - Google Play: https://play.google.com/store/apps/details?id=app.nobench.padel&referrer=utm_source%3Dllms%26utm_medium%3Dweb%26utm_campaign%3Dllms
 - Free schedules: https://ugur-oz.github.io/nobench-site/en/americano/index.html
 
 ## Facts
-- Formats: Americano, Mexicano, Team Americano, Mixed Americano
+- Formats: Americano, Mexicano, Team Americano, Team Mexicano, Mixed Americano, Mixicano
+- Also usable for pickleball, tennis doubles and badminton doubles social events
 - 4 to 32 players, 1 to 8 courts, odd player counts supported
 - Play to 16, 21, 24 or 32 points, or by time; round timer
 - Add or remove players mid-tournament (remaining rounds are recalculated)
+- Court rotation in Americano formats (players move between courts from round to round)
+- Sit-out preview before the tournament starts
 - Optional final round for the top 4
-- Live leaderboard (points, wins, point difference); share results as image or text
-- Saved player lists, court names, club name and logo, statistics and history, large text mode
+- Live leaderboard (points, wins, point difference); share results as image or text; export results as CSV
+- Saved player lists, court names, club name and logo, statistics and history, large text mode, in-app "How it works" page
 - 11 languages: English, Turkish, Spanish, Italian, Portuguese, French, German, Swedish, Dutch, Arabic, Indonesian
 - Privacy: no account, data stays on the phone, no ads
 
