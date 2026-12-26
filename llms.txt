@@ -6,7 +6,7 @@
 - Free schedules for 4 to 24 players (type in names, print): https://ugur-oz.github.io/nobench-site/en/americano/index.html
 - Padel Americano rules, explained simply: https://ugur-oz.github.io/nobench-site/en/padel-americano-rules.html
 - Americano or Mexicano: what is the difference?: https://ugur-oz.github.io/nobench-site/en/americano-vs-mexicano.html
-- The site is also available in Spanish, Italian, German, Dutch, Swedish and Turkish
+- The site is also available in Spanish, Italian, French, Portuguese, German, Dutch, Swedish, Indonesian, Arabic and Turkish
 - Developer: ufe digital, https://ufedigital.vercel.app/nobench
 
 ## Facts
