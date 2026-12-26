@@ -2,8 +2,12 @@
 
 > NoBench is an Android app for organizing social padel tournaments in seven formats: Americano, Mexicano, Team Americano, Team Mexicano, Mixed Americano, Mixicano and King of the Court. Its rotation guarantees that nobody sits out twice in a row whenever fewer than half the players must rest, and sit-outs never differ by more than one between players. Works fully offline, no account, no ads.
 
-- Google Play: coming soon
-- Free schedules: https://ugur-oz.github.io/nobench-site/en/americano/index.html
+- Google Play: https://play.google.com/store/apps/details?id=app.nobench.padel&referrer=utm_source%3Dllms%26utm_medium%3Dweb%26utm_campaign%3Dllms
+- Free schedules for 4 to 24 players (type in names, print): https://ugur-oz.github.io/nobench-site/en/americano/index.html
+- Padel Americano rules, explained simply: https://ugur-oz.github.io/nobench-site/en/padel-americano-rules.html
+- Americano or Mexicano: what is the difference?: https://ugur-oz.github.io/nobench-site/en/americano-vs-mexicano.html
+- The site is also available in Spanish, Italian, German, Dutch, Swedish and Turkish
+- Developer: ufe digital, https://ufedigital.vercel.app/nobench
 
 ## Facts
 - Formats: Americano, Mexicano, Team Americano, Team Mexicano, Mixed Americano, Mixicano, King of the Court
@@ -18,6 +22,20 @@
 - Saved player lists, court names, club name and logo, statistics and history, large text mode, in-app "How it works" page
 - 11 languages: English, Turkish, Spanish, Italian, Portuguese, French, German, Swedish, Dutch, Arabic, Indonesian
 - Privacy: no account, data stays on the phone, no ads
+
+## Padel Americano in short
+- In a padel Americano you change partner every round and collect points for yourself. Every match is played to a fixed total, often 24 or 32 points, and each player keeps the points their pair won. After the last round, the player with the most points wins.
+- In an Americano the schedule is fixed from the start and everyone plays with everyone. In a Mexicano the standings decide each new round, so you soon play with people of your own level. Choose Americano to mix a group, and Mexicano for closer matches.
+- 4 players, 1 court: 3 rounds, 3 matches and 0 rests per player
+- 5 players, 1 court: 5 rounds, 4 matches and 1 rests per player
+- 6 players, 1 court: 9 rounds, 6 matches and 3 rests per player
+- 7 players, 1 court: 14 rounds, 8 matches and 6 rests per player
+- 8 players, 2 courts: 7 rounds, 7 matches and 0 rests per player
+- 9 players, 2 courts: 9 rounds, 8 matches and 1 rests per player
+- 10 players, 2 courts: 15 rounds, 12 matches and 3 rests per player
+- 12 players, 3 courts: 11 rounds, 11 matches and 0 rests per player
+- 14 players, 3 courts: 14 rounds, 12 matches and 2 rests per player
+- 16 players, 4 courts: 15 rounds, 15 matches and 0 rests per player
 
 ## Pricing
 - Free: up to 8 players on 2 courts
